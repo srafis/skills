@@ -11,6 +11,7 @@ npx skills add srafis/skills
 - [azure-boards](skills/azure-boards/SKILL.md)
 - [clockify](skills/clockify/SKILL.md)
 - [meeting-mom](skills/meeting-mom/SKILL.md)
+- [pitch-film](skills/pitch-film/SKILL.md)
 - [ticket-execution](skills/ticket-execution/SKILL.md)
 - [video-to-transcript](skills/video-to-transcript/SKILL.md)
 

@@ -1,0 +1,7 @@
+{
+  "title": "Example pitch",
+  "tail": 3.5,
+  "sfx_stop_line": "build",
+  "sfx_stop_offset": -0.5,
+  "music_gain": 0.234
+}

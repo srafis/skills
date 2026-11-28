@@ -1,0 +1,16 @@
+.env
+.env.*
+node_modules/
+__pycache__/
+video/main.js
+video/stills/
+video/frames/
+video/sfx.json
+video/sched.json
+video/meta.json
+*.mp4
+*.wav
+*.npy
+audio/vo/*.mp3
+audio/vo/*.words.json
+audio/vo/*.alignment.json

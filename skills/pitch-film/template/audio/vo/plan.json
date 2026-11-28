@@ -1,0 +1,8 @@
+{
+  "lead": 0.4,
+  "acts": [{"id": "a1", "phrases": [
+    {"id": "arrive", "text": "Documents arrive.", "pause": 0.5},
+    {"id": "decide", "text": "Your team decides.", "pause": 0.7},
+    {"id": "build", "text": "We build agents like this, at Siffars.", "display": "We build agents like this, at Sifars.", "pause": 0.4}
+  ]}]
+}

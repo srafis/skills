@@ -1,0 +1,16 @@
+{
+  "voice_id": "dXtC3XhB9GtPusIpNtQx",
+  "model": "eleven_v4",
+  "settings": {
+    "stability": 0.78,
+    "similarity_boost": 0.82,
+    "style": 0.0,
+    "use_speaker_boost": true
+  },
+  "acts": [
+    {
+      "id": "a1",
+      "text": "Documents arrive.\n\nYour team decides.\n\nWe build agents like this, at Siffars."
+    }
+  ]
+}

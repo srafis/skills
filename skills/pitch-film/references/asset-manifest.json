@@ -1,0 +1,266 @@
+[
+  {
+    "path": "video/assets/dot-avatar.png",
+    "source": "dot-close/video/assets/dot-avatar.png",
+    "bytes": 227210,
+    "sha256": "e7db0181dcb9dd1bfe1f2959593ccbdb343defc09340f96dcbef95bc70e80345"
+  },
+  {
+    "path": "video/assets/dot.png",
+    "source": "dot-close/video/assets/dot.png",
+    "bytes": 1916027,
+    "sha256": "966ef0332c65e5c297ea57278ee6298a0b8abd93c7e15f6e89c4f83618650d2b"
+  },
+  {
+    "path": "video/assets/fonts/SF-Pro.ttf",
+    "source": "dot-close/video/assets/fonts/SF-Pro.ttf",
+    "bytes": 21249904,
+    "sha256": "26e2ab7338d25b79276b9363f22bb7576850f7f326a8fb97ba2419cf0f923012"
+  },
+  {
+    "path": "video/assets/fonts/lato-latin-400-normal.woff2",
+    "source": "dot-close/video/assets/fonts/lato-latin-400-normal.woff2",
+    "bytes": 23580,
+    "sha256": "918b7dc3e2e2d015c16ce08b57bcb64d2253bafc1707658f361e72865498e537"
+  },
+  {
+    "path": "video/assets/fonts/lato-latin-700-normal.woff2",
+    "source": "dot-close/video/assets/fonts/lato-latin-700-normal.woff2",
+    "bytes": 23040,
+    "sha256": "c447dd7677b419db7b21dbdfc6277c7816a913ffda76fd2e52702df538de0e49"
+  },
+  {
+    "path": "video/assets/fonts/lato-latin-900-normal.woff2",
+    "source": "dot-close/video/assets/fonts/lato-latin-900-normal.woff2",
+    "bytes": 22504,
+    "sha256": "08664859baab5ed98f0bf818ed77e38464ff1826dc6406d5ecbd651409afbd92"
+  },
+  {
+    "path": "video/assets/logos/apple.svg",
+    "source": "dot-close/video/assets/logos/apple.svg",
+    "bytes": 690,
+    "sha256": "7834279835bdfb4d48a56e4daae398938cd81272c82874b4ea9f67c091fe5698"
+  },
+  {
+    "path": "video/assets/logos/asana-logo.svg",
+    "source": "dot-close/video/assets/logos/asana-logo.svg",
+    "bytes": 614,
+    "sha256": "f1a2bf6a5b20d6f369657f56a9abe3231e4201a4c7238b1b72be846c646368cc"
+  },
+  {
+    "path": "video/assets/logos/drive.svg",
+    "source": "dot-close/video/assets/logos/drive.svg",
+    "bytes": 734,
+    "sha256": "2a0272583e3ea138ba5b809d9fa7d099b7b31e18221d5550c4e6f0d8866d4f84"
+  },
+  {
+    "path": "video/assets/logos/dropbox.svg",
+    "source": "dot-close/video/assets/logos/dropbox.svg",
+    "bytes": 408,
+    "sha256": "ef6eeed72f74fcd89674afd62dcf451eaf48c360da516679b08c1e99a8ea0819"
+  },
+  {
+    "path": "video/assets/logos/gmail.svg",
+    "source": "dot-close/video/assets/logos/gmail.svg",
+    "bytes": 720,
+    "sha256": "6e0a1db3ce3893a809c3293bf0780902cad270ed443bb118cfcbc40647e272ab"
+  },
+  {
+    "path": "video/assets/logos/google-sheets.svg",
+    "source": "dot-close/video/assets/logos/google-sheets.svg",
+    "bytes": 5073,
+    "sha256": "1e610a408605d9cfc1e90683ef25f360e7eaa6eb89c4c54dcab40a19b5c72562"
+  },
+  {
+    "path": "video/assets/logos/microsoft-excel.svg",
+    "source": "dot-close/video/assets/logos/microsoft-excel.svg",
+    "bytes": 5282,
+    "sha256": "5bc26d57588379670dbe146095096bdb9b615c0b6904153bdeffc81e7904949d"
+  },
+  {
+    "path": "video/assets/logos/microsoft-teams.svg",
+    "source": "dot-close/video/assets/logos/microsoft-teams.svg",
+    "bytes": 4240,
+    "sha256": "4062cb6a318a51966278983171dae4a207d42ea9454c1fc5df75ff3bfb6cb4db"
+  },
+  {
+    "path": "video/assets/logos/onedrive.svg",
+    "source": "dot-close/video/assets/logos/onedrive.svg",
+    "bytes": 5529,
+    "sha256": "8362ba656c60d5301a8064f557bcd9108aedfddbb63c01a0b0c2b6c7b27bfa60"
+  },
+  {
+    "path": "video/assets/logos/outlook.svg",
+    "source": "dot-close/video/assets/logos/outlook.svg",
+    "bytes": 8541,
+    "sha256": "334bf1a0ef366570a80d62faa0dc9c34de094cbc18c4935f2ceb26a140875d5b"
+  },
+  {
+    "path": "video/assets/logos/quickbooks.svg",
+    "source": "dot-close/video/assets/logos/quickbooks.svg",
+    "bytes": 677,
+    "sha256": "d5a398a718e8cc41d8c4deaef430ba3db881351bc89b38cefb66046c0f42ded9"
+  },
+  {
+    "path": "video/assets/logos/sage.svg",
+    "source": "dot-close/video/assets/logos/sage.svg",
+    "bytes": 1839,
+    "sha256": "89a4c0be8ffaa878b96d8e523165f52de92c3b3cd03ecb9ae9a944ea08fd7cbb"
+  },
+  {
+    "path": "video/assets/logos/slack.svg",
+    "source": "dot-close/video/assets/logos/slack.svg",
+    "bytes": 1497,
+    "sha256": "29734796b3a85f9d0e03150d53142fab0b7f994ae80c7e3e1efd0bef52c12f5d"
+  },
+  {
+    "path": "video/assets/logos/whatsapp-icon.svg",
+    "source": "dot-close/video/assets/logos/whatsapp-icon.svg",
+    "bytes": 1590,
+    "sha256": "a4b676938ab2392d5755b2f9c99bf465587b72c984558e5e798d203645f9a0e7"
+  },
+  {
+    "path": "video/assets/logos/xero.svg",
+    "source": "dot-close/video/assets/logos/xero.svg",
+    "bytes": 1813,
+    "sha256": "ff689d32b888a8604db797d8ff4a313a34e010fbd9ec970916bcb8a88ec8222f"
+  },
+  {
+    "path": "video/assets/sifars-mark-white.png",
+    "source": "dot-close/video/assets/sifars-mark-white.png",
+    "bytes": 67272,
+    "sha256": "9c03019c552bfe9eb6d8bce0a1174b1624f0a0f11fba35a64528c30986cf903a"
+  },
+  {
+    "path": "video/assets/sifars-wordmark-white.png",
+    "source": "dot-close/video/assets/sifars-wordmark-white.png",
+    "bytes": 123902,
+    "sha256": "6f1593ce934eb3f6c3f99d1be55806ab26613cdbf97574de35e22f1762d602ab"
+  },
+  {
+    "path": "audio/sfx/chime.mp3",
+    "source": "dot-close/audio/sfx/chime.mp3",
+    "bytes": 26792,
+    "sha256": "9157447f2e3576d3bf9f0b44e7ed80f1fbfe56e138f6c29fef6a45e8b6684613"
+  },
+  {
+    "path": "audio/sfx/click.mp3",
+    "source": "dot-close/audio/sfx/click.mp3",
+    "bytes": 1923,
+    "sha256": "82694bfd2a53991607d12a96bb6154e52359067f9cba685e5ae782f2350d49b0"
+  },
+  {
+    "path": "audio/sfx/clock.mp3",
+    "source": "dot-close/audio/sfx/clock.mp3",
+    "bytes": 26792,
+    "sha256": "022689f2f5441bacebf4bfc03a45f1f29659766b9a50fbc3058f446e8415d89f"
+  },
+  {
+    "path": "audio/sfx/count.mp3",
+    "source": "dot-close/audio/sfx/count.mp3",
+    "bytes": 21358,
+    "sha256": "e5cfb730671de5da846f43534d5a0f5eb6de8cd70926940e39bc3e79686b12d7"
+  },
+  {
+    "path": "audio/sfx/drop.mp3",
+    "source": "dot-close/audio/sfx/drop.mp3",
+    "bytes": 8820,
+    "sha256": "23499799e3bdad3ccefa2ab9bf346efdc45d5658202b762ae8e17ab599228d12"
+  },
+  {
+    "path": "audio/sfx/find.mp3",
+    "source": "dot-close/audio/sfx/find.mp3",
+    "bytes": 12163,
+    "sha256": "7a8a2af0591fca564ec8af326097815929095d0ac843909a0872da2299145437"
+  },
+  {
+    "path": "audio/sfx/logo.mp3",
+    "source": "dot-close/audio/sfx/logo.mp3",
+    "bytes": 39331,
+    "sha256": "8354621027ebd25c51f913bfe7768c5daae33e319ccbd5dd2fc0455917538256"
+  },
+  {
+    "path": "audio/sfx/notify.mp3",
+    "source": "dot-close/audio/sfx/notify.mp3",
+    "bytes": 17179,
+    "sha256": "7cfd91e980d69df1bfe93b3d6bf7c4b12bffd5402be96ff554427ad98bcad33a"
+  },
+  {
+    "path": "audio/sfx/outlook.mp3",
+    "source": "dot-close/audio/sfx/outlook.mp3",
+    "bytes": 46548,
+    "sha256": "7ff0866791af430f97d0ce74e4ef40761c439ef73c385afb68a5431a7e4650bb"
+  },
+  {
+    "path": "audio/sfx/pop.mp3",
+    "source": "dot-close/audio/sfx/pop.mp3",
+    "bytes": 10492,
+    "sha256": "c8f54d69c6ca0cad42e6ae4d6238ee58a9be87195087f79a0f6d26eec8bba0d0"
+  },
+  {
+    "path": "audio/sfx/scan.mp3",
+    "source": "dot-close/audio/sfx/scan.mp3",
+    "bytes": 26792,
+    "sha256": "a3b490a3e7360787a4332133afcb90b083089a3ad7d7e196d6f3e56750c98e9c"
+  },
+  {
+    "path": "audio/sfx/scroll.mp3",
+    "source": "dot-close/audio/sfx/scroll.mp3",
+    "bytes": 23030,
+    "sha256": "44ae7f902d5f6860270dce6dca8140d59e330911ae912df2c4ffaea6f2688dd7"
+  },
+  {
+    "path": "audio/sfx/send.mp3",
+    "source": "dot-close/audio/sfx/send.mp3",
+    "bytes": 10492,
+    "sha256": "3cb03009e921a88957c45e0b7f6b22c5b563f8c1fa8d31e5dc0314e28445be62"
+  },
+  {
+    "path": "audio/sfx/sent.mp3",
+    "source": "dot-close/audio/sfx/sent.mp3",
+    "bytes": 12163,
+    "sha256": "a1eccffdb6d50b921e0a8f2031e0550b31686e87e200da01d610be1c444462fd"
+  },
+  {
+    "path": "audio/sfx/slack.mp3",
+    "source": "dot-close/audio/sfx/slack.mp3",
+    "bytes": 15067,
+    "sha256": "530cc90e941b532c4acb7ae100682c0c5adce2b6d67151dc0a8567bb474b004b"
+  },
+  {
+    "path": "audio/sfx/swell.mp3",
+    "source": "dot-close/audio/sfx/swell.mp3",
+    "bytes": 33061,
+    "sha256": "87bb8a92fd8199d4964d713f464c2125a1c5e951d2857b7792c8f90bd762cc52"
+  },
+  {
+    "path": "audio/sfx/thud.mp3",
+    "source": "dot-close/audio/sfx/thud.mp3",
+    "bytes": 23030,
+    "sha256": "6c5870d19af18ff2094b27c3312b2c801e87c7c8ef0bde92a239cc6860b0a0a3"
+  },
+  {
+    "path": "audio/sfx/tick.mp3",
+    "source": "dot-close/audio/sfx/tick.mp3",
+    "bytes": 8820,
+    "sha256": "a381f2abd002dbcabef847e347028aeab5c7a761596ad8e83f262e232dc607f6"
+  },
+  {
+    "path": "audio/sfx/typing.mp3",
+    "source": "dot-close/audio/sfx/typing.mp3",
+    "bytes": 40585,
+    "sha256": "36091b3c3746087be1d9fa84b55bda7b8610c5e576ffd6b93bf04f0614388b67"
+  },
+  {
+    "path": "audio/sfx/whoosh.mp3",
+    "source": "law-firm-privacy/audio/sfx/whoosh.mp3",
+    "bytes": 12716,
+    "sha256": "0c51b549a5aa3a2afba3c6d7ce947ab70e1326fba8a8e480a234d503b963a7b0"
+  },
+  {
+    "path": "audio/sfx/window.mp3",
+    "source": "law-firm-privacy/audio/sfx/window.mp3",
+    "bytes": 9836,
+    "sha256": "2d54e17f4f9c369fbc749890b7f019efe6f14cb4bcc846e82b42f84ea2729ce4"
+  }
+]

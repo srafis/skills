@@ -1,0 +1,100 @@
+{
+  "duration": 7.4,
+  "lines": [
+    {
+      "id": "arrive",
+      "act": "a1",
+      "text": "Documents arrive.",
+      "start": 0.4,
+      "end": 1.35
+    },
+    {
+      "id": "decide",
+      "act": "a1",
+      "text": "Your team decides.",
+      "start": 2.15,
+      "end": 3.55
+    },
+    {
+      "id": "build",
+      "act": "a1",
+      "text": "We build agents like this, at Sifars.",
+      "start": 4.6,
+      "end": 7.0
+    }
+  ],
+  "words": [
+    {
+      "line": "arrive",
+      "w": "Documents",
+      "start": 0.4,
+      "end": 0.804
+    },
+    {
+      "line": "arrive",
+      "w": "arrive.",
+      "start": 0.875,
+      "end": 1.279
+    },
+    {
+      "line": "decide",
+      "w": "Your",
+      "start": 2.15,
+      "end": 2.547
+    },
+    {
+      "line": "decide",
+      "w": "team",
+      "start": 2.617,
+      "end": 3.013
+    },
+    {
+      "line": "decide",
+      "w": "decides.",
+      "start": 3.083,
+      "end": 3.48
+    },
+    {
+      "line": "build",
+      "w": "We",
+      "start": 4.6,
+      "end": 4.891
+    },
+    {
+      "line": "build",
+      "w": "build",
+      "start": 4.943,
+      "end": 5.234
+    },
+    {
+      "line": "build",
+      "w": "agents",
+      "start": 5.286,
+      "end": 5.577
+    },
+    {
+      "line": "build",
+      "w": "like",
+      "start": 5.629,
+      "end": 5.92
+    },
+    {
+      "line": "build",
+      "w": "this,",
+      "start": 5.971,
+      "end": 6.263
+    },
+    {
+      "line": "build",
+      "w": "at",
+      "start": 6.314,
+      "end": 6.606
+    },
+    {
+      "line": "build",
+      "w": "Sifars.",
+      "start": 6.657,
+      "end": 6.949
+    }
+  ]
+}

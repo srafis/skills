@@ -1,0 +1,9 @@
+{
+  "sections": [
+    {"name": "problem", "from": 0, "to": "line:decide", "chords": ["Am", "Fmaj7", "Dm", "E"]},
+    {"name": "turn", "from": "line:decide", "to": "line:build", "chords": ["C", "G/B", "Am", "F"]},
+    {"name": "logo", "from": "line:build", "to": "END", "chords": ["C"], "bars_per_chord": 8}
+  ],
+  "intensity": [[0, 0.12], ["line:decide", 0.7], ["line:build", 0.6], ["END", 0]],
+  "hits": [["line:decide", 70]]
+}
